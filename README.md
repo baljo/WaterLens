@@ -4,6 +4,8 @@
 
 WaterLens is an experimental water-analysis prototype built with the **Arduino UNO Q**, four Grove water sensors, **Edge Impulse** machine learning, a local web dashboard, and a local AI interpretation layer.
 
+[Read the full WaterLens article with photos, diagrams and model results](docs/article/WaterLens.md)
+
 The system records a multichannel sensor pattern from a water sample and evaluates it in two complementary ways:
 
 1. a multiclass model compares the measurement with previously learned sample groups;
